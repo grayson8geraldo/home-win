@@ -1,0 +1,20 @@
+feature,importance
+rating_diff,0.22499039546096253
+rating_form_interaction,0.20654539424888374
+Match Score Prediction (Home),0.1339391467624096
+Team Rating (Home),0.12288780225255948
+pred_score_diff,0.12286676496579813
+form_diff,0.12072337240996221
+Team Rating (Away),0.11167447192132912
+pred_dominance,0.09381412637578647
+Team Form (Home),0.08755169160013004
+Team Form (Away),0.08318591977890548
+Match Score Prediction (Away),0.07599012443574024
+pred_score_home,0.06065579189759448
+strength_diff,0.05184736277212701
+pred_score_away,0.04232565986463533
+pred_bts,0.03898904280909339
+XG_Predictability_Home,0.02269379559973567
+predictability_diff,0.021304577964622273
+pred_cs_diff,0.013005379738740467
+XG_Predictability_Away,0.005624445338122721
